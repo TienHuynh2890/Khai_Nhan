@@ -1,0 +1,289 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "3e552eb2-2699-4793-9761-807e9474a8da")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 63.5 15.24)
+		(size 17.78 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1d87d19b-6f3a-430f-b2a7-e5c5cd078575")
+		(property "Sheetname" "NODE 3"
+			(at 63.5 14.5284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "NODE 3.kicad_sch"
+			(at 63.5 25.9846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Khai_Nhan"
+				(path "/3e552eb2-2699-4793-9761-807e9474a8da"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 39.37 15.24)
+		(size 17.78 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2123ae71-4446-44f1-9123-fff2ab03424e")
+		(property "Sheetname" "NODE 2"
+			(at 39.37 14.5284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "NODE 2.kicad_sch"
+			(at 39.37 25.9846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Khai_Nhan"
+				(path "/3e552eb2-2699-4793-9761-807e9474a8da"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 111.76 15.24)
+		(size 17.78 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2f499fb6-c78c-46bb-9ce0-6b332c945e26")
+		(property "Sheetname" "NODE 5"
+			(at 111.76 14.5284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "NODE 5.kicad_sch"
+			(at 111.76 25.9846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Khai_Nhan"
+				(path "/3e552eb2-2699-4793-9761-807e9474a8da"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 87.63 15.24)
+		(size 17.78 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5164ad3e-b082-4fcf-9c04-37581625263e")
+		(property "Sheetname" "NODE 4"
+			(at 87.63 14.5284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "NODE 4.kicad_sch"
+			(at 87.63 25.9846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Khai_Nhan"
+				(path "/3e552eb2-2699-4793-9761-807e9474a8da"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 15.24 15.24)
+		(size 17.78 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7e79c6fb-6302-4d4f-ae21-8bd908c799a3")
+		(property "Sheetname" "NODE 1"
+			(at 15.24 14.5284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "NODE 1.kicad_sch"
+			(at 15.24 25.9846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Khai_Nhan"
+				(path "/3e552eb2-2699-4793-9761-807e9474a8da"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 135.89 15.24)
+		(size 17.78 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "da284ad0-f2eb-4485-933a-3f92015830f5")
+		(property "Sheetname" "NODE 6"
+			(at 135.89 14.5284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "NODE 6.kicad_sch"
+			(at 135.89 25.9846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Khai_Nhan"
+				(path "/3e552eb2-2699-4793-9761-807e9474a8da"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
